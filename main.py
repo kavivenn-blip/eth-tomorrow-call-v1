@@ -8,9 +8,9 @@ Standard library only, no network, fully deterministic.
 import os
 
 TEXT = (
-    "ETH closes tomorrow at $1,440\u2013$1,470: the $1,243 flush on 5 December "
+    "ETH closes tomorrow at $1,450\u2013$1,480: the $1,243 flush on 5 December "
     "washed out longs on $31.9B volume, and buyers reclaimed $1,400 within a day, "
-    "so the snap-back carries toward the $1,454 intraday high. "
+    "so the snap-back carries past the $1,454 intraday high. "
     "A daily close below $1,327 voids the call."
 )
 
